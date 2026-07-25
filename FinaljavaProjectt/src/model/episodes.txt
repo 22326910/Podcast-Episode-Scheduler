@@ -1,0 +1,11 @@
+Regular|Regular|CMPE313|60|SCHEDULED|2025-12-31T11:15
+Regular|Regular|lkjklj|60|SCHEDULED|2026-01-01T11:20
+Regular|Regular|kkl|50|PUBLISHED|null
+Regular|Regular|dfs6|35|SCHEDULED|2026-01-08T12:50
+Regular|Regular|dfs|35|DRAFT|null
+Regular|Regular|dfs|35|SCHEDULED|2026-02-04T12:50
+Regular|Regular|lkmkl;|50|DRAFT|null
+Regular|Regular|lkm|50|DRAFT|null
+Regular|Regular|kl;l|60|DRAFT|null
+Regular|Regular|ghdgf|50|PUBLISHED|null
+Regular|Regular|ll|50|SCHEDULED|2026-07-26T12:19

@@ -1,0 +1,112 @@
+/* -------------------------------------------------
+   Minimal JavaFX theme (simple + clean)
+   ------------------------------------------------- */
+
+.root {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-font-size: 13px;
+    -fx-background-color: #f7f7f7;
+}
+
+/* Header */
+.header {
+    -fx-padding: 14 16;
+    -fx-background-color: white;
+    -fx-border-color: #e6e6e6;
+    -fx-border-width: 0 0 1 0;
+}
+
+.label.app-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222;
+}
+
+.label.sub-title {
+    -fx-font-size: 12px;
+    -fx-text-fill: #666;
+}
+
+/* Cards / Panels */
+.card {
+    -fx-background-color: white;
+    -fx-border-color: #e6e6e6;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 14;
+}
+
+/* Section titles */
+.label.section-title {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #222;
+}
+
+/* Form controls */
+.text-field,
+.combo-box,
+.date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #cfcfcf;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8 10;
+}
+
+.text-field:focused,
+.combo-box:focused,
+.date-picker:focused {
+    -fx-border-color: #4c84ff;
+}
+
+/* Buttons */
+.button {
+    -fx-background-radius: 6;
+    -fx-padding: 8 12;
+    -fx-font-weight: bold;
+}
+
+.button.primary {
+    -fx-background-color: #4c84ff;
+    -fx-text-fill: white;
+}
+
+.button.secondary {
+    -fx-background-color: #efefef;
+    -fx-text-fill: #222;
+}
+
+.button.primary:hover {
+    -fx-background-color: #3b74f0;
+}
+
+.button.secondary:hover {
+    -fx-background-color: #e3e3e3;
+}
+
+/* List */
+.list-view {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #e6e6e6;
+}
+
+/* Status bar */
+.status-bar {
+    -fx-padding: 10 14;
+    -fx-background-color: white;
+    -fx-border-color: #e6e6e6;
+    -fx-border-width: 1 0 0 0;
+    -fx-text-fill: #555;
+}
+
+.button.delete {
+    -fx-background-color: #e74c3c;
+    -fx-text-fill: white;
+}
+
+.button.delete:hover {
+    -fx-opacity: 0.9;
+}
+

@@ -1,0 +1,82 @@
+/* ===== ROOT ===== */
+.root {
+    -fx-font-family: "Segoe UI", Arial;
+    -fx-background-color: #f4f6f9;
+}
+
+/* ===== TITLES ===== */
+.label.title {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #333;
+}
+
+/* ===== INPUT FIELDS ===== */
+.text-field,
+.combo-box,
+.date-picker {
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+    -fx-border-color: #cfd4da;
+    -fx-padding: 6;
+}
+
+.text-field:focused,
+.combo-box:focused,
+.date-picker:focused {
+    -fx-border-color: #4f8cff;
+}
+
+/* ===== BUTTONS ===== */
+.button {
+    -fx-background-color: #4f8cff;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-padding: 8 16;
+}
+
+.button:hover {
+    -fx-background-color: #3b74e6;
+}
+
+.button.secondary {
+    -fx-background-color: #6c757d;
+}
+
+.button.secondary:hover {
+    -fx-background-color: #5a6268;
+}
+
+/* ===== LIST VIEW ===== */
+.list-view {
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-border-color: #dcdcdc;
+}
+
+.list-cell {
+    -fx-padding: 10;
+}
+
+.list-cell:selected {
+    -fx-background-color: #4f8cff;
+    -fx-text-fill: white;
+}
+
+/* ===== PANELS ===== */
+.panel {
+    -fx-background-color: white;
+    -fx-background-radius: 12;
+    -fx-padding: 15;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 10, 0, 0, 2);
+}
+
+/* ===== STATUS BAR ===== */
+.status-bar {
+    -fx-padding: 10;
+    -fx-background-color: white;
+    -fx-border-color: #dcdcdc;
+    -fx-border-width: 1 0 0 0;
+    -fx-text-fill: #555;
+}
